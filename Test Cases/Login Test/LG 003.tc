@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Login without credentials</description>
+   <name>LG 003</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>03e5038b-2abf-4cde-93c1-dcf9a596108b</testCaseGuid>
+</TestCaseEntity>

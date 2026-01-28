@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>SATC001 - Shop Finish Valid</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>119292aa-c36e-4629-b4a6-6141261d7c76</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Invalid Credential</description>
+   <name>LG 002</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>703e9c97-181b-4f82-ad66-e8be05a46abd</testCaseGuid>
+</TestCaseEntity>
